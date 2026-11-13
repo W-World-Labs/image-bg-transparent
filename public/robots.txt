@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://image-bg-transparent.pages.dev/sitemap.xml

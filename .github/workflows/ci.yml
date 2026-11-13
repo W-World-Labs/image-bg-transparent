@@ -1,0 +1,47 @@
+name: Public source CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-source-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - name: Package verified source
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/source-package"
+          git archive --format=tar HEAD | gzip -n > "$RUNNER_TEMP/source-package/image-bg-transparent-source.tar.gz"
+          git rev-parse HEAD > "$RUNNER_TEMP/source-package/COMMIT"
+          cd "$RUNNER_TEMP/source-package"
+          sha256sum image-bg-transparent-source.tar.gz COMMIT > SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: image-bg-transparent-source
+          path: ${{ runner.temp }}/source-package/
+          if-no-files-found: error
+          retention-days: 1

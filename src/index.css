@@ -1,0 +1,84 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family:
+    'Segoe UI',
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: #e8e6e3;
+  background: #0f1115;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+.prerender-main {
+  width: min(100% - 4rem, 1120px);
+  margin: 1rem auto 2rem;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  color: #b8c0cc;
+  line-height: 1.75;
+}
+
+.prerender-shell .header {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  width: min(100% - 4rem, 1120px);
+  margin: 0 auto;
+  padding: 2rem 0 1rem;
+}
+
+.prerender-shell .logo {
+  padding: 0.5rem 0.65rem;
+  border: 1px solid rgba(99, 179, 237, 0.35);
+  border-radius: 12px;
+  background: rgba(99, 179, 237, 0.12);
+  font-size: 2rem;
+}
+
+.prerender-shell h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.prerender-shell .tagline {
+  margin: 0.35rem 0 0;
+  color: #9aa3b2;
+  line-height: 1.55;
+}
+
+.prerender-main h2 {
+  color: #eef6fc;
+}
+
+.prerender-main p {
+  max-width: 74ch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+button,
+input {
+  font: inherit;
+}

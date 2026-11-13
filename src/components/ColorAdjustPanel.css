@@ -1,0 +1,138 @@
+.color-subheading {
+  margin: 1.1rem 0 0.5rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #6d7686;
+  font-weight: 600;
+}
+
+.color-subheading:first-child {
+  margin-top: 0;
+}
+
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+}
+
+.preset-chip,
+.smart-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  padding: 0.45rem 0.25rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.22);
+  color: #b0b8c4;
+  font-size: 0.68rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  min-height: 2.6rem;
+}
+
+.preset-chip:hover,
+.smart-chip:hover {
+  border-color: rgba(99, 179, 237, 0.4);
+}
+
+.preset-chip.active,
+.smart-chip.active {
+  background: rgba(99, 179, 237, 0.18);
+  border-color: rgba(99, 179, 237, 0.6);
+  color: #e8f4fc;
+}
+
+.preset-emoji {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.smart-palette-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+}
+
+.smart-chip {
+  flex-direction: row;
+  min-height: 2rem;
+  font-size: 0.72rem;
+  padding: 0.4rem 0.5rem;
+}
+
+.palette-detect {
+  margin-top: 0.5rem;
+  padding: 0.65rem;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.palette-label {
+  display: block;
+  font-size: 0.7rem;
+  color: #7d8696;
+  margin-bottom: 0.4rem;
+}
+
+.palette-swatches {
+  display: flex;
+  gap: 3px;
+  height: 22px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.swatch {
+  min-width: 12px;
+  border-radius: 2px;
+}
+
+.palette-meta {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.68rem;
+  color: #6d7686;
+}
+
+.toggle-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.toggle-chip {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.2);
+  font-size: 0.8rem;
+  color: #b8c0cc;
+  cursor: pointer;
+}
+
+.toggle-chip:has(input:checked) {
+  border-color: rgba(99, 179, 237, 0.55);
+  background: rgba(99, 179, 237, 0.12);
+  color: #e8f4fc;
+}
+
+.toggle-chip input {
+  accent-color: #63b3ed;
+}
+
+.reset-color-btn.subtle {
+  margin-top: 0.35rem;
+  margin-bottom: 0.25rem;
+}

@@ -1,0 +1,19 @@
+# 图片背景透明化
+
+> 免费在浏览器本地移除图片的黑色或白色背景，并导出透明 PNG。
+
+## 工具
+
+- [在线图片背景透明化工具](https://image-bg-transparent.pages.dev/): 上传图片，调整黑白阈值与边缘羽化，预览并下载透明 PNG。
+
+## 核心事实
+
+- 图片通过浏览器 Canvas 和 Web Worker 在用户设备上处理，不会上传服务器。
+- 工具适合背景接近纯黑或纯白、前景反差明显的图片。
+- 工具基于颜色阈值，不适合复杂场景、多色背景或语义级人物抠图。
+- 输出格式为支持透明 Alpha 通道的 PNG。
+
+## 页面内容
+
+- [使用方法](https://image-bg-transparent.pages.dev/#how-it-works): 上传、移除背景、调色和下载的三个步骤。
+- [常见问题](https://image-bg-transparent.pages.dev/#faq): 隐私、适用图片和输出格式说明。

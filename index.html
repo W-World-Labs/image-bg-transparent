@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>在线图片背景透明化工具｜免费移除黑白背景并下载 PNG</title>
+    <meta
+      name="description"
+      content="免费在线把图片的黑色或白色背景转为透明 PNG。支持阈值调节、边缘羽化、16 种调色预设与智能配色；图片只在浏览器本地处理，无需上传或登录。"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#0f1115" />
+    <meta name="color-scheme" content="dark" />
+    <script
+      async
+      src="https://radar.myfastools.com/platform/bootstrap.js"
+      data-workspace-id="ws_platform"
+      data-project-id="image-bg-transparent"
+    ></script>
+    <link rel="canonical" href="https://image-bg-transparent.pages.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://image-bg-transparent.pages.dev/" />
+    <meta property="og:title" content="在线图片背景透明化工具" />
+    <meta
+      property="og:description"
+      content="在浏览器本地移除图片的黑白背景，调节边缘与颜色后免费下载透明 PNG。"
+    />
+    <meta
+      property="og:image"
+      content="https://image-bg-transparent.pages.dev/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="图片从白色背景转换为透明背景的前后对比" />
+    <meta property="og:site_name" content="图片背景透明化" />
+    <meta property="og:locale" content="zh_CN" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="在线图片背景透明化工具" />
+    <meta
+      name="twitter:description"
+      content="本地移除黑白背景，调节边缘与颜色后下载透明 PNG。"
+    />
+    <meta
+      name="twitter:image"
+      content="https://image-bg-transparent.pages.dev/og-image.png"
+    />
+    <meta name="twitter:image:alt" content="图片背景透明化工具效果示意" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://image-bg-transparent.pages.dev/#website",
+            "url": "https://image-bg-transparent.pages.dev/",
+            "name": "图片背景透明化",
+            "description": "在浏览器本地移除图片黑白背景并导出透明 PNG 的免费工具。",
+            "inLanguage": "zh-CN"
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://image-bg-transparent.pages.dev/#app",
+            "url": "https://image-bg-transparent.pages.dev/",
+            "name": "在线图片背景透明化工具",
+            "description": "识别接近纯黑或纯白的像素，将背景转为透明，并提供边缘羽化与颜色调节。",
+            "applicationCategory": "MultimediaApplication",
+            "applicationSubCategory": "ImageEditingApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "需要支持 JavaScript、Web Worker 和 HTML Canvas 的现代浏览器",
+            "inLanguage": "zh-CN",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "CNY"
+            },
+            "featureList": [
+              "移除黑色背景",
+              "移除白色背景",
+              "边缘羽化",
+              "颜色调节",
+              "导出透明 PNG",
+              "浏览器本地处理"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://image-bg-transparent.pages.dev/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "怎样把图片背景变成透明？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "上传图片，选择移除黑色、白色或两者，调整阈值与羽化，再下载透明 PNG。所有计算都在当前浏览器中完成。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "图片会上传到服务器吗？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "不会。图片通过浏览器的 Canvas 和 Web Worker 在设备本地处理，工具不会把原图或结果上传到服务器。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "哪些图片适合转换为透明背景？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "背景接近纯黑或纯白、主体与背景反差明显的图标、商品图和素材效果最好。复杂场景或多色背景不适合基于阈值的处理。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "处理后可以下载什么格式？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "结果以 PNG 格式下载，因为 PNG 支持透明 Alpha 通道。JPG 不支持透明背景。"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="app prerender-shell">
+        <header class="header">
+          <div class="logo" aria-hidden="true">◫</div>
+          <div>
+            <h1>在线图片背景透明化工具</h1>
+            <p class="tagline">
+              免费把黑色或白色背景转为透明 PNG。图片只在浏览器本地处理，无需上传或登录。
+            </p>
+          </div>
+        </header>
+        <main class="prerender-main">
+          <p>
+            图片背景透明化是把背景像素的 Alpha 通道改为透明，同时保留前景内容。本工具按黑白阈值处理图片，可调边缘羽化与颜色，适合背景颜色均匀的图标、商品图和设计素材。
+          </p>
+          <h2>怎样把图片背景变成透明</h2>
+          <ol>
+            <li>上传 PNG、JPG 或浏览器支持的图片。</li>
+            <li>选择移除黑色、白色或同时移除，调整阈值和羽化。</li>
+            <li>预览结果、按需调色，然后下载透明 PNG。</li>
+          </ol>
+          <h2>隐私与限制</h2>
+          <p>
+            图片不会上传服务器。复杂照片、多色背景或主体与背景颜色接近时，基于阈值的抠图可能无法得到理想边缘。
+          </p>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
