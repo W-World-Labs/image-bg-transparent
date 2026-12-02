@@ -35,7 +35,7 @@ The canonical URL in index.html, robots.txt, sitemap.xml, llms.txt and
 seoAssets.test.ts must remain consistent. Preserve the accessible local file
 input, keyboard focus indicators, semantic controls and error announcements.
 public/_headers contains the CSP; changes must retain worker-src self/blob
-functionality and the existing Radar script/connect origin. Do not add image
+functionality and same-origin script/connect restrictions. Do not add image
 uploads or bypass CSP. The source snapshot omits unverified promotional media;
 operators must supply their own authorized public/og-image.png before deployment.
 Cloudflare account settings and deployment permissions belong to the operator.

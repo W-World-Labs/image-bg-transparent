@@ -25,9 +25,7 @@ The included public/favicon.svg is the application's simple geometric icon.
 User-selected images exist only in browser memory and are never part of this
 repository. No user photo collection, private operations material, credentials,
 models, weights, training data, protected plugin, or private service source is
-shipped. The existing public Radar bootstrap URL and public site canonical
-URL are retained as application integration contracts; the telemetry service
-is external and is not relicensed or operated by this source distribution.
+shipped. The public build uses same-origin scripts and does not initialize telemetry.
 
 CI validates the original typecheck, lint, unit tests and production build on
 public standard GitHub runners. The downloadable artifact contains source,

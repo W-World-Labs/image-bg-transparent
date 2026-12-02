@@ -167,17 +167,20 @@ function createMainThreadClient(): ImageClient {
   return {
     async load(file) {
       const bitmap = await createImageBitmap(file)
-      const canvas = document.createElement('canvas')
-      canvas.width = bitmap.width
-      canvas.height = bitmap.height
-      const c2d = canvas.getContext('2d', { willReadFrequently: true })
-      if (!c2d) throw new Error('Canvas 2D context unavailable')
-      c2d.drawImage(bitmap, 0, 0)
-      bitmap.close()
-      source = c2d.getImageData(0, 0, canvas.width, canvas.height)
-      base = null
-      palette = null
-      return { width: canvas.width, height: canvas.height }
+      try {
+        const canvas = document.createElement('canvas')
+        canvas.width = bitmap.width
+        canvas.height = bitmap.height
+        const c2d = canvas.getContext('2d', { willReadFrequently: true })
+        if (!c2d) throw new Error('Canvas 2D context unavailable')
+        c2d.drawImage(bitmap, 0, 0)
+        source = c2d.getImageData(0, 0, canvas.width, canvas.height)
+        base = null
+        palette = null
+        return { width: canvas.width, height: canvas.height }
+      } finally {
+        bitmap.close()
+      }
     },
     async removeBackground(options) {
       if (!source) throw new Error('尚未加载图片')
