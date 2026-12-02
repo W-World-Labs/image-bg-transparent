@@ -18,9 +18,8 @@ The original OG promotional PNG has a project-author commit record but no
 separate original-creation or permission record, so it is omitted rather than
 relicensed. Unused starter artwork and brand/social-logo sprites are also
 omitted; no application import or test depends on those files. Existing SEO
-metadata URLs remain unchanged. Supply an authorized public/og-image.png
-(1200 by 630 pixels) and update the canonical URLs before deploying a new site.
-The included public/favicon.svg is the application's simple geometric icon.
+metadata URLs remain unchanged. The public social preview is an original
+typographic image. The favicon is the application's geometric icon.
 
 User-selected images exist only in browser memory and are never part of this
 repository. No user photo collection, private operations material, credentials,
@@ -29,5 +28,5 @@ shipped. The public build uses same-origin scripts and does not initialize telem
 
 CI validates the original typecheck, lint, unit tests and production build on
 public standard GitHub runners. The downloadable artifact contains source,
-COMMIT, and SHA256SUMS. It does not deploy, install models, or establish live
-production, hardware, or manual browser acceptance.
+COMMIT, and SHA256SUMS. The production site artifact includes the project
+license and bundled dependency notices and is deployed to Cloudflare Pages.

@@ -20,21 +20,7 @@ npm run preview
 
 ## 部署到 Cloudflare Pages
 
-### 方式一：Dashboard
-
-1. 将本仓库连接到自己的 Cloudflare Pages 项目；本仓库不会自动配置或部署生产站点。
-2. Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect Git，并选择该仓库
-3. 构建设置：
-   - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-   - **Node version:** 22（或项目所用版本）
-
-### 方式二：Wrangler CLI
-
-```bash
-npm run build
-npx wrangler pages deploy dist --project-name=image-bg-transparent
-```
+发布 GitHub 正式 Release 或在 main 手动运行 Production release。工作流通过类型检查、Lint、测试和构建后，将同一份静态产物部署到 https://image-bg-transparent.pages.dev/ 。仓库变量 `CLOUDFLARE_ACCOUNT_ID` 指定目标账户，仓库密钥 `CLOUDFLARE_API_TOKEN` 使用该账户的 Cloudflare Pages Edit 权限。线上 `/version.json` 记录对应的 GitHub 提交。
 
 ## 阈值说明
 
@@ -72,8 +58,6 @@ npm test
 npm run build
 ```
 
-CI 通过后提供带准确提交号和 SHA-256 的源码工件。不会部署站点，也不上传用户图片。
+CI 通过后提供带准确提交号和 SHA-256 的源码工件。生产静态包同时包含项目许可及打包依赖的许可说明。
 
 MIT 适用于本项目自有代码；作者署名、静态素材及第三方依赖边界见 [PUBLIC_SOURCE.md](PUBLIC_SOURCE.md)。依赖按锁文件从公开 npm 获取，保留各自许可证。没有模型、模型权重、训练数据或图片样本集。公开版本只加载本站脚本，图片处理和 PNG 导出均在浏览器内完成。
-
-公开源码不含原始 OG 宣传图和未引用的脚手架素材；现有 SEO URL 与测试保留。自行部署前请提供有权使用的 `public/og-image.png`（1200×630），并同步修改规范域名与相关测试。源码与 CI 验证不代表生产部署或真实浏览器端交互验收。

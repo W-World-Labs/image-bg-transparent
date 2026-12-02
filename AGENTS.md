@@ -23,7 +23,7 @@ Read README.md and PUBLIC_SOURCE.md before changing distribution boundaries.
 Use Node.js 22 and the committed npm lock file. The existing commands are
 `npm run typecheck`, `npm run lint`, `npm test`, and `npm run build`.
 GitHub CI runs them on standard public runners and archives source after success.
-Do not run deployment as part of validation. Never commit node_modules, dist,
+Production release runs deploy the verified site to Cloudflare Pages. Never commit node_modules, dist,
 credentials, user images, model weights, or local caches.
 
 Before reviewing or changing browser HTML/CSS/JavaScript, use the
@@ -37,5 +37,5 @@ input, keyboard focus indicators, semantic controls and error announcements.
 public/_headers contains the CSP; changes must retain worker-src self/blob
 functionality and same-origin script/connect restrictions. Do not add image
 uploads or bypass CSP. The source snapshot omits unverified promotional media;
-operators must supply their own authorized public/og-image.png before deployment.
+the public/og-image.png preview is original artwork.
 Cloudflare account settings and deployment permissions belong to the operator.
