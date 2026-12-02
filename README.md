@@ -20,7 +20,7 @@ npm run preview
 
 ## 部署到 Cloudflare Pages
 
-发布 GitHub 正式 Release 或在 main 手动运行 Production release。工作流通过类型检查、Lint、测试和构建后，将同一份静态产物部署到 https://image-bg-transparent.pages.dev/ 。仓库变量 `CLOUDFLARE_ACCOUNT_ID` 指定目标账户，仓库密钥 `CLOUDFLARE_API_TOKEN` 使用该账户的 Cloudflare Pages Edit 权限。线上 `/version.json` 记录对应的 GitHub 提交。
+发布 GitHub 正式 Release 或在 main 手动运行 Production release。工作流通过类型检查、Lint、测试和构建后，将同一份静态产物部署到 https://image-bg-transparent.pages.dev/ 。仓库变量 `CLOUDFLARE_ACCOUNT_ID` 指定目标账户，仅向本仓库开放的组织级 Actions Secret `CLOUDFLARE_API_TOKEN` 使用该账户的 Cloudflare Pages Edit 权限。线上 `/version.json` 记录对应的 GitHub 提交。
 
 ## 阈值说明
 
